@@ -1,0 +1,25 @@
+circuit_config:
+  skip_every: 1
+  skip_reflectivity: 0.1
+  memristors_paralel: 1
+  memristors_series: 3
+  interferometer_eps: 0
+  imperfect_pnr_param: 0
+  update_rule: 5
+  averages_length: 4
+  encoding_type: 3
+  state_preperation_params: null
+  state_tomography_params: null
+
+reservoir_config:
+  multiplexing: 1
+  warmup_time: 20
+
+data_config:
+  # experiment: "mackey-glass_-1"
+  # experiment: "santafe_laser_-1"
+  experiment: "narma_2"
+  data_length: 500
+  split_ratio: 0.5
+  forecast_length: 20
+  run_num: 5
